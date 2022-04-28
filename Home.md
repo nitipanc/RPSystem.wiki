@@ -1,6 +1,6 @@
 #  Welcome to the RPSystem wiki!
 
-#  RPSystem is the home automation system to measure temperature and humidity of room at all time.
+#  RPSystem Adaptive Software is the home automation system to measure temperature and humidity of home for real time system based of Adaptive Autosar architecture. 
 ## 1. Build Environment, Hardware/Software Component and configuration. 
 * Windows Eclipse & SysGCC to development environment
 * Rasberry Pi as platform
